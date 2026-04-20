@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Layer 9 — AI Infrastructure. One System.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="font-link" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+
+<script>
+  const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
+    "accent": "#ff4a1c",
+    "bg": "white",
+    "density": "compact",
+    "typePairing": "grotesk-plex",
+    "heroVariant": "bigtype",
+    "motion": true
+  }/*EDITMODE-END*/;
+  window.__TWEAKS__ = { ...TWEAK_DEFAULTS };
+</script>
+
+<link rel="stylesheet" href="styles.css?v=6" />
+
+<template id="__bundler_thumbnail">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <rect width="600" height="600" fill="#f2efe8"/>
+  <g transform="translate(300 300)">
+    <circle cx="-110" cy="0" r="56" fill="none" stroke="#111" stroke-width="10"/>
+    <circle cx="0" cy="0" r="10" fill="#111"/>
+    <circle cx="30" cy="0" r="10" fill="#111"/>
+    <circle cx="-30" cy="0" r="10" fill="#111"/>
+    <circle cx="0" cy="30" r="10" fill="#111"/>
+    <circle cx="0" cy="-30" r="10" fill="#111"/>
+    <circle cx="30" cy="30" r="10" fill="#111"/>
+    <circle cx="-30" cy="-30" r="10" fill="#111"/>
+    <circle cx="30" cy="-30" r="10" fill="#111"/>
+    <circle cx="-30" cy="30" r="10" fill="#111"/>
+    <circle cx="110" cy="0" r="56" fill="#ff4a1c"/>
+  </g>
+  <text x="50" y="540" font-family="Helvetica, Arial, sans-serif" font-size="36" font-weight="800" fill="#111" letter-spacing="2">LAYER 9</text>
+  <text x="50" y="568" font-family="monospace" font-size="13" fill="#6b675f" letter-spacing="2">AI INFRASTRUCTURE · ONE SYSTEM</text>
+</svg>
+</template>
+
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav" data-screen-label="Nav">
+  <a href="#top" data-jump class="nav__logo">
+    <span class="logo-mark">◐</span>
+    <span class="logo-word">LAYER&nbsp;9</span>
+  </a>
+  <div class="nav__spacer" aria-hidden="true"></div>
+  <nav class="nav__links">
+    <a href="#services" data-jump>Services</a>
+    <a href="#security" data-jump>Security</a>
+    <a href="#faq" data-jump>FAQ</a>
+    <a href="#contact" data-jump>Contact</a>
+    <a href="#contact" data-jump class="nav__cta">+&nbsp;Start a Project&nbsp;+</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" data-screen-label="01 Hero">
+  <div class="hero__inner">
+    <div class="hero__left">
+      <div class="hero__label">
+        <span class="tick">[001]</span>
+        <span>LAYER 9 / INTRODUCTION</span>
+      </div>
+      <h1 class="hero__headline">
+        The <em>AI layer</em> between your team <span class="accent">and tools.</span>
+      </h1>
+      <p class="hero__sub">
+        We build agents that live inside your tools, understand your context, and operate within the boundaries you define.
+      </p>
+      <div class="hero__actions">
+        <a href="#contact" data-jump class="btn btn--primary">+&nbsp;Start a Project&nbsp;+</a>
+        <a href="#services" data-jump class="btn btn--ghost">How it works →</a>
+      </div>
+    </div>
+    <div class="hero__right" id="hero-viz">
+      <!-- injected by script -->
+    </div>
+  </div>
+  <div class="hero__meta">
+    <div class="hero__meta-left">
+      <span class="blinker">▼</span>
+      <span>Scroll to explore</span>
+    </div>
+    <div class="hero__meta-right">
+      <span>[LAYER&nbsp;9 / 2025]</span>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE STRIP -->
+<section class="marquee" aria-hidden="true">
+  <div class="marquee__track" id="marquee-track"></div>
+</section>
+
+<!-- PROCESS (scroll-sticky) -->
+<section class="process" id="services" data-screen-label="02 Services">
+  <div class="section-head">
+    <div class="section-head__label"><span class="tick">[002]</span> How it works</div>
+    <h2 class="section-head__title">Four steps from <em>idea</em> to <em>running system.</em></h2>
+  </div>
+
+  <div class="process__stage">
+    <div class="process__rail">
+      <div class="process__sticky">
+        <div class="process__num" id="process-num">01</div>
+        <div class="process__kicker" id="process-kicker">Discover</div>
+        <div class="process__counter"><span id="process-counter">01</span> / 04</div>
+      </div>
+    </div>
+    <div class="process__steps">
+      <article class="process__step" data-step="01" data-kicker="Discover">
+        <header>
+          <span class="mono-tag">01 / Discover</span>
+          <h3>Map where manual effort creates the most drag.</h3>
+        </header>
+        <p>We sit inside your operations for a week. We watch the forms your ops team fills out twice, the tabs that never close, the email threads that escalate for no reason. Then we write it down — in order, with numbers.</p>
+        <ul class="bullets">
+          <li>Workflow audit</li>
+          <li>Drag index scoring</li>
+          <li>Scope &amp; feasibility memo</li>
+        </ul>
+      </article>
+
+      <article class="process__step" data-step="02" data-kicker="Design">
+        <header>
+          <span class="mono-tag">02 / Design</span>
+          <h3>Structure the automation around your systems and the level of control you need.</h3>
+        </header>
+        <p>Agents are architected against your stack, your permissions, and your governance. Approval gates where you want them. No gates where you don't. Everything is a diagram before it is code.</p>
+        <ul class="bullets">
+          <li>System diagram</li>
+          <li>Permission scoping</li>
+          <li>Approval &amp; escalation map</li>
+        </ul>
+      </article>
+
+      <article class="process__step" data-step="03" data-kicker="Build">
+        <header>
+          <span class="mono-tag">03 / Build</span>
+          <h3>Integrate agents into the tools your team already uses.</h3>
+        </header>
+        <p>No new interface to learn. We deploy inside the CRMs, ticketing systems, inboxes, and docs your team already opens every morning. The UI is the tool they already know.</p>
+        <ul class="bullets">
+          <li>In-stack deployment</li>
+          <li>Credential rotation</li>
+          <li>Shadow run + cutover</li>
+        </ul>
+      </article>
+
+      <article class="process__step" data-step="04" data-kicker="Operate">
+        <header>
+          <span class="mono-tag">04 / Operate</span>
+          <h3>Train the team, monitor, refine, and expand over time.</h3>
+        </header>
+        <p>We stay on. We watch the audit log with you. We tune the boundaries when the business changes. When the first workflow is stable, we point at the next one.</p>
+        <ul class="bullets">
+          <li>Team enablement</li>
+          <li>Continuous tuning</li>
+          <li>Workflow expansion</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM NARRATIVE (scroll-pinned, full-bleed dark) -->
+<section class="problem" data-screen-label="03 Problem">
+  <div class="problem__sticky">
+    <div class="problem__label">
+      <span class="tick">[003]</span>
+      <span>The problem</span>
+    </div>
+    <div class="problem__statements">
+      <div class="problem__statement is-active" data-idx="0">
+        <span class="problem__idx">i.</span>
+        <p>Every business has dozens of tools that <span class="underline">don't talk</span> to each other.</p>
+      </div>
+      <div class="problem__statement" data-idx="1">
+        <span class="problem__idx">ii.</span>
+        <p>AI was supposed to fix that — instead it added <span class="underline">more tabs</span> to switch between.</p>
+      </div>
+      <div class="problem__statement" data-idx="2">
+        <span class="problem__idx">iii.</span>
+        <p>Layer 9 connects what you <span class="accent">already use</span> and puts agents on the repetitive work.</p>
+      </div>
+      <div class="problem__statement" data-idx="3">
+        <span class="problem__idx">iv.</span>
+        <p>Your team makes decisions. The system handles <span class="accent">everything in between.</span></p>
+      </div>
+    </div>
+    <div class="problem__progress">
+      <div class="problem__bar"><div class="problem__bar-fill" id="problem-bar"></div></div>
+      <div class="problem__counter"><span id="problem-counter">01</span> / 04</div>
+    </div>
+  </div>
+  <!-- scroll track -->
+  <div class="problem__track"></div>
+</section>
+
+<!-- SOLUTION -->
+<section class="solution" id="solution" data-screen-label="04 Solution">
+  <div class="section-head">
+    <div class="section-head__label"><span class="tick">[004]</span> The solution</div>
+    <h2 class="section-head__title">We connect your systems and deploy <em>agents that do the work.</em></h2>
+  </div>
+  <div class="solution__grid">
+    <p class="solution__body">
+      Not another tool. A system that removes work from your team while keeping humans in control.
+      We sit between the stack you already pay for and the outcomes you actually need.
+    </p>
+    <div class="solution__verbs">
+      <div class="verb"><span class="verb__num">01</span><span class="verb__word">Retrieve</span></div>
+      <div class="verb"><span class="verb__num">02</span><span class="verb__word">Process</span></div>
+      <div class="verb"><span class="verb__num">03</span><span class="verb__word">Update</span></div>
+      <div class="verb"><span class="verb__num">04</span><span class="verb__word">Route</span></div>
+      <div class="verb"><span class="verb__num">05</span><span class="verb__word">Trigger</span></div>
+      <div class="verb"><span class="verb__num">06</span><span class="verb__word">Scale</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- USE CASES (editorial index) -->
+<section class="usecases" id="usecases" data-screen-label="05 Use Cases">
+  <div class="section-head">
+    <div class="section-head__label"><span class="tick">[005]</span> Use cases</div>
+    <h2 class="section-head__title">Where the <em>work</em> lives.</h2>
+  </div>
+
+  <ol class="usecases__list">
+    <li class="uc" data-idx="01">
+      <span class="uc__num">01</span>
+      <span class="uc__title">Knowledge Retrieval</span>
+      <span class="uc__rule"></span>
+      <span class="uc__desc">Surface answers from scattered documentation instantly.</span>
+      <span class="uc__tag">DOCS · WIKI · SLACK</span>
+    </li>
+    <li class="uc" data-idx="02">
+      <span class="uc__num">02</span>
+      <span class="uc__title">Onboarding</span>
+      <span class="uc__rule"></span>
+      <span class="uc__desc">Guide new hires through setup and training automatically.</span>
+      <span class="uc__tag">HRIS · IT · ACCESS</span>
+    </li>
+    <li class="uc" data-idx="03">
+      <span class="uc__num">03</span>
+      <span class="uc__title">CRM Operations</span>
+      <span class="uc__rule"></span>
+      <span class="uc__desc">Keep records updated without manual data entry.</span>
+      <span class="uc__tag">CRM · SALES</span>
+    </li>
+    <li class="uc" data-idx="04">
+      <span class="uc__num">04</span>
+      <span class="uc__title">Document Processing</span>
+      <span class="uc__rule"></span>
+      <span class="uc__desc">Extract, validate, and route information at scale.</span>
+      <span class="uc__tag">OPS · FINANCE</span>
+    </li>
+    <li class="uc" data-idx="05">
+      <span class="uc__num">05</span>
+      <span class="uc__title">Monitoring &amp; Alerts</span>
+      <span class="uc__rule"></span>
+      <span class="uc__desc">Watch systems and escalate issues intelligently.</span>
+      <span class="uc__tag">INFRA · ONCALL</span>
+    </li>
+    <li class="uc" data-idx="06">
+      <span class="uc__num">06</span>
+      <span class="uc__title">Email Triage</span>
+      <span class="uc__rule"></span>
+      <span class="uc__desc">Classify, prioritize, and draft responses automatically.</span>
+      <span class="uc__tag">INBOX · SUPPORT</span>
+    </li>
+    <li class="uc" data-idx="07">
+      <span class="uc__num">07</span>
+      <span class="uc__title">Browser Automation</span>
+      <span class="uc__rule"></span>
+      <span class="uc__desc">Agents use web interfaces, fill forms, and run compliance workflows.</span>
+      <span class="uc__tag">WEB · FORMS · COMPLIANCE</span>
+    </li>
+  </ol>
+</section>
+
+<!-- SECURITY BANNER -->
+<section class="security" id="security" data-screen-label="06 Security">
+  <div class="security__grid">
+    <div class="security__head">
+      <div class="section-head__label"><span class="tick">[006]</span> Security</div>
+      <h2 class="security__title">Controlled <em>execution.</em></h2>
+      <p class="security__body">
+        Every deployment runs with enterprise-grade security controls built in.
+      </p>
+      <a href="#contact" data-jump class="btn btn--primary">+&nbsp;Learn More&nbsp;+</a>
+    </div>
+    <div class="security__pills">
+      <span class="pill"><span class="pill__dot"></span>Dedicated Environments</span>
+      <span class="pill"><span class="pill__dot"></span>Scoped Permissions</span>
+      <span class="pill"><span class="pill__dot"></span>Approval Gates</span>
+      <span class="pill"><span class="pill__dot"></span>Full Auditability</span>
+    </div>
+  </div>
+</section>
+
+<!-- MISSION BANNER removed -->
+
+<!-- FAQ -->
+<section class="faq" id="faq" data-screen-label="08 FAQ">
+  <div class="section-head">
+    <div class="section-head__label"><span class="tick">[008]</span> FAQ</div>
+    <h2 class="section-head__title">Common questions.</h2>
+  </div>
+  <div class="faq__list" id="faq-list">
+    <details class="faq__item" open>
+      <summary>
+        <span class="faq__num">01</span>
+        <span class="faq__q">How is this different from buying an AI tool?</span>
+        <span class="faq__toggle" aria-hidden="true">+</span>
+      </summary>
+      <div class="faq__a">
+        A tool gives your team another interface to manage. We deliver a deployed system that operates inside your existing stack against a specific workflow, removing work rather than adding it.
+      </div>
+    </details>
+    <details class="faq__item">
+      <summary>
+        <span class="faq__num">02</span>
+        <span class="faq__q">Do we need a specific platform?</span>
+        <span class="faq__toggle" aria-hidden="true">+</span>
+      </summary>
+      <div class="faq__a">
+        No. We work across the models, databases, and systems you already run. Our agents integrate with your existing infrastructure.
+      </div>
+    </details>
+    <details class="faq__item">
+      <summary>
+        <span class="faq__num">03</span>
+        <span class="faq__q">How do you handle security?</span>
+        <span class="faq__toggle" aria-hidden="true">+</span>
+      </summary>
+      <div class="faq__a">
+        Every engagement runs in a dedicated environment with scoped permissions, isolated execution, approval gates, and full auditability.
+      </div>
+    </details>
+    <details class="faq__item">
+      <summary>
+        <span class="faq__num">04</span>
+        <span class="faq__q">Where do we start?</span>
+        <span class="faq__toggle" aria-hidden="true">+</span>
+      </summary>
+      <div class="faq__a">
+        One workflow. We identify the highest-drag operation in your organization and ship a system that handles it.
+      </div>
+    </details>
+    <details class="faq__item">
+      <summary>
+        <span class="faq__num">05</span>
+        <span class="faq__q">What if our workflow isn't a good fit?</span>
+        <span class="faq__toggle" aria-hidden="true">+</span>
+      </summary>
+      <div class="faq__a">
+        We'll tell you upfront. If a workflow doesn't have the structure, volume, or control surface to justify automation, we recommend against deployment.
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="finalcta" id="contact" data-screen-label="09 Contact">
+  <div class="finalcta__inner">
+    <div class="finalcta__label"><span class="tick">[009]</span> Start here</div>
+    <h2 class="finalcta__text">
+      One workflow.<br/>
+      <span class="accent">One path forward.</span>
+    </h2>
+    <p class="finalcta__body">
+      Start with the operation that creates the most drag. We'll show you what's possible.
+    </p>
+    <div class="finalcta__actions">
+      <a href="#contact" data-jump class="btn btn--primary btn--lg">+&nbsp;Start a Project&nbsp;+</a>
+      <a href="#services" data-jump class="btn btn--ghost btn--lg">View Services</a>
+    </div>
+    <!-- big lockup removed -->
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" data-screen-label="Footer">
+  <div class="footer__grid">
+    <div class="footer__brand">
+      <div class="footer__logo">
+        <span class="logo-mark">◐</span>
+        <span class="logo-word">LAYER&nbsp;9</span>
+      </div>
+      <div class="footer__tag">AI INFRASTRUCTURE · ONE SYSTEM</div>
+      <div class="footer__addr">timur@layer-nine.ai</div>
+    </div>
+    <div class="footer__col">
+      <div class="footer__h">Site</div>
+      <a href="#services" data-jump>Services</a>
+      <a href="#security" data-jump>Security</a>
+      <a href="#faq" data-jump>FAQ</a>
+      <a href="#contact" data-jump>Contact</a>
+    </div>
+    <div class="footer__col">
+      <div class="footer__h">Index</div>
+      <a href="#services" data-jump>How it works</a>
+      <a href="#usecases" data-jump>Use cases</a>
+      <a href="#security" data-jump>Security</a>
+      <a href="#faq" data-jump>FAQ</a>
+    </div>
+  </div>
+  <div class="footer__base">
+    <span>© 2025 LAYER 9 SYSTEMS</span>
+    <span class="footer__base-mid">The enablement layer between your team and your stack.</span>
+    <span>[v.9.0 · MMXXV]</span>
+  </div>
+</footer>
+
+<!-- TWEAKS PANEL -->
+<div id="tweaks-root"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
