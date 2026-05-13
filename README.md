@@ -1,4 +1,4 @@
-# Layer 9 — Landing Page
+# Layer Nine — Landing Page
 
 Static one-page site. No build step.
 
